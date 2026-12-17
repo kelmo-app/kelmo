@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/Button';
 import { Checkbox } from '@/components/ui/Fields';
 import { AFTER_ALL_OPTIONS } from '@/lib/afterAll';
 import type { AfterAllMode } from '@/types';
-import { ART_LABEL, artKind } from './fileArt';
+import { ART_LABEL, artKind } from './artKind';
 import { FileArt } from './FileArt';
 import { ConnectionTable, SegmentBar } from './ConnectionPanel';
 import { fullPath, percentOf, progressRows, statusText } from './popupLogic';

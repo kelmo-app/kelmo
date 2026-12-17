@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { DownloadItem, Queue } from '@/types';
-import { buildRowMenu, menuTargets, resumeKind, type MenuEntry } from './rowMenu';
+import { buildRowMenu, menuTargets, resumeKind, type MenuEntry } from './menuLogic';
 
 const mk = (id: string, status: DownloadItem['status'], queueId = 'q1') => ({ id, status, queueId, fileName: id }) as DownloadItem;
 const queues = [{ id: 'q1', name: 'Main' }, { id: 'q2', name: 'Night' }] as Queue[];

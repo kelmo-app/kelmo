@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent as Rea
 import { createPortal } from 'react-dom';
 import { ChevronRight } from 'lucide-react';
 import { cn } from '@/lib/cn';
-import type { MenuEntry, RowAction } from './rowMenu';
+import type { MenuEntry, RowAction } from './menuLogic';
 
 interface Props {
   x: number;

@@ -16,7 +16,7 @@ import { AFTER_ALL_OPTIONS } from '@/lib/afterAll';
 import { requestRemove } from '@/hooks/useShortcuts';
 import { useItemActions } from '@/hooks/useItemActions';
 import { RowMenu } from '@/features/simple/RowMenu';
-import { buildRowMenu, menuTargets, resumeKind, type RowAction } from '@/features/simple/rowMenu';
+import { buildRowMenu, menuTargets, resumeKind, type RowAction } from '@/features/simple/menuLogic';
 import { EmptyState, Wordmark } from '@/components/Common';
 import { ModeSwitch } from '@/components/ModeSwitch';
 import { SimpleTree } from '@/features/simple/SimpleTree';

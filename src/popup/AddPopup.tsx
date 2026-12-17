@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/Button';
 import { Checkbox, Select } from '@/components/ui/Fields';
 import { parseMirrors } from '@/lib/mirrors';
 import { FileArt } from './FileArt';
-import { ART_LABEL, artKind } from './fileArt';
+import { ART_LABEL, artKind } from './artKind';
 import { categoryOfName, findUnfinishedMatch, folderFor } from './popupLogic';
 import { LoginFields } from '@/components/LoginFields';
 import { VideoPanel } from '@/components/VideoPanel';

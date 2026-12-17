@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ART_LABEL, artKind } from './fileArt';
+import { ART_LABEL, artKind } from './artKind';
 
 describe('file artwork', () => {
   it('picks artwork from the extension, any case', () => {

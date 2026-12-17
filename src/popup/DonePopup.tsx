@@ -5,7 +5,7 @@ import { Checkbox } from '@/components/ui/Fields';
 import { formatBytes } from '@/lib/format';
 import { fullPath } from './popupLogic';
 import { FileArt } from './FileArt';
-import { artKind } from './fileArt';
+import { artKind } from './artKind';
 import { usePopupItem } from './usePopupItem';
 
 /** IDM's "Download complete": where it went, Open / Open folder / Close, and "don't show again". */

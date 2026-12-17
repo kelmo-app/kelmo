@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ART_LABEL, type ArtKind } from './fileArt';
+import { ART_LABEL, type ArtKind } from './artKind';
 
 /** Hand-drawn artwork per kind of file. Warm copper palette, readable on dark and light windows. */
 const C = { hi: '#ffd7a1', mid: '#f59a3b', low: '#b9561b', ink: '#2b160b', paper: '#fff4e3', line: '#e3b985' };
