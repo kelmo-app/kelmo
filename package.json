@@ -19,7 +19,7 @@
     "test:e2e": "playwright test",
     "package": "npm run build && electron-builder --publish never --linux --win",
     "package:linux": "npm run build && electron-builder --publish never --linux AppImage dir && bash scripts/make-rpm.sh && (bash scripts/make-deb.sh || echo \"(.deb skipped: sudo dnf install dpkg, then npm run package:deb)\")",
-    "package:win": "npm run build && electron-builder --publish never --win",
+    "package:win": "npm run build && electron-builder --publish never --config.npmRebuild=false --win",
     "dev:nosandbox": "concurrently -k -n vite,electron -c cyan,yellow \"vite --host 127.0.0.1\" \"wait-on tcp:127.0.0.1:5173 && cross-env KELMO_DEV=1 electron . --no-sandbox\"",
     "test:engine": "node --test engine/test/download.test.mjs engine/test/host.test.mjs engine/test/http.test.mjs engine/test/hash.test.mjs engine/test/hls.test.mjs engine/test/ytdlp.test.mjs engine/test/torrent.test.mjs",
     "package:ext": "node scripts/pack-extension.mjs",
